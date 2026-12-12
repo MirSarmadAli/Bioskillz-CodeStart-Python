@@ -1,0 +1,7 @@
+algorithm,category,time_ms
+Binary Search,Searching,0.8
+Quick Sort,Sorting,5.4
+Merge Sort,Sorting,6.2
+Linear Search,Searching,12.0
+Insertion Sort,Sorting,31.2
+Bubble Sort,Sorting,48.5
